@@ -1,0 +1,1216 @@
+<!doctype html>
+
+<html class="dark" lang="pt-BR">
+  <head>
+    <meta charset="utf-8" />
+    <meta content="width=device-width, initial-scale=1.0" name="viewport" />
+    <link
+      rel="shortcut icon"
+      href="./assets/avatar-cria.png"
+      type="image/x-icon"
+    />
+    <title>CRIA Influ - Influencer Marketing</title>
+    <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;700;800;900&amp;display=swap"
+      rel="stylesheet"
+    />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap"
+      rel="stylesheet"
+    />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap"
+      rel="stylesheet"
+    />
+    <script id="tailwind-config">
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            colors: {
+              primary: "#deb735",
+              "primary-dark": "#a17918",
+              "background-light": "#f8f7f6",
+              "background-dark": "#000000",
+              "surface-dark": "#121212",
+            },
+            fontFamily: {
+              display: ["Inter", "sans-serif"],
+            },
+            borderRadius: {
+              DEFAULT: "1rem",
+              lg: "2rem",
+              xl: "3rem",
+              full: "9999px",
+            },
+          },
+        },
+      };
+    </script>
+    <style>
+      body {
+        font-family: "Inter", sans-serif;
+      }
+      .glass-header {
+        backdrop-filter: blur(12px);
+        background-color: rgba(0, 0, 0, 0.8);
+      }
+      .gold-gradient-text {
+        background: linear-gradient(to right, #deb735, #a17918);
+        -webkit-background-clip: text;
+        -webkit-text-fill-color: transparent;
+      }
+    </style>
+  </head>
+  <body
+    class="bg-background-light dark:bg-background-dark text-white font-display overflow-x-hidden"
+  >
+    <!-- Header -->
+    <header
+      class="fixed top-0 w-full z-50 glass-header border-b border-white/10 px-6 lg:px-40 py-4"
+    >
+      <div class="max-w-[1200px] mx-auto flex items-center justify-between">
+        <!-- LOGO COM IMG -->
+        <div class="flex items-center gap-3">
+          <a href="#" class="cursor-pointer">
+            <img
+              src="./assets/logo.png"
+              alt="CRIA Logo"
+              class="w-auto h-12"
+              loading="lazy"
+            />
+          </a>
+        </div>
+
+        <!-- NAV DESKTOP -->
+        <nav class="hidden md:flex items-center gap-8">
+          <a
+            class="text-sm font-medium hover:text-primary transition-colors"
+            href="#"
+            >Início</a
+          >
+          <a
+            class="text-sm font-medium hover:text-primary transition-colors"
+            href="#sobre"
+            >Sobre</a
+          >
+          <a
+            class="text-sm font-medium hover:text-primary transition-colors"
+            href="#casting"
+            >Casting</a
+          >
+          <a
+            class="text-sm font-medium hover:text-primary transition-colors"
+            href="#marcas"
+            >Marcas</a
+          >
+          <a
+            class="text-sm font-medium hover:text-primary transition-colors"
+            href="#equipe"
+            >Equipe</a
+          >
+          <a
+            class="text-sm font-medium hover:text-primary transition-colors"
+            href="#contato"
+            >Contato</a
+          >
+        </nav>
+
+        <!-- CTA DESKTOP -->
+        <button
+          class="hidden md:block bg-primary hover:bg-primary-dark text-black px-6 py-2.5 rounded-full font-bold text-sm transition-all transform hover:scale-105"
+        >
+          Fale com a CRIA
+        </button>
+
+        <!-- HAMBURGER MOBILE -->
+        <button
+          id="mobile-menu-btn"
+          class="md:hidden p-2 rounded-full hover:bg-white/10 transition-all"
+        >
+          <span class="material-symbols-outlined text-2xl">menu</span>
+        </button>
+      </div>
+    </header>
+
+    <!-- MENU MOBILE FULLSCREEN -->
+    <div
+      id="mobile-menu"
+      class="fixed inset-0 z-[99] bg-black/98 backdrop-blur-xl md:hidden flex flex-col transform -translate-x-full transition-transform duration-300 ease-in-out"
+    >
+      <!-- HEADER MENU MOBILE -->
+      <div
+        class="flex items-center justify-between p-6 border-b border-white/10"
+      >
+        <button
+          id="close-menu-btn"
+          class="p-2 rounded-full hover:bg-white/10 transition-all"
+        >
+          <span class="material-symbols-outlined text-2xl">close</span>
+        </button>
+      </div>
+
+      <!-- LINKS MENU MOBILE (SEM CTA) -->
+      <nav class="flex-1 flex flex-col justify-center px-6 space-y-6">
+        <a
+          href="#"
+          class="mobile-nav-link text-xl font-medium text-center py-3 block hover:text-primary transition-colors"
+          >Início</a
+        >
+        <a
+          href="#sobre"
+          class="mobile-nav-link text-xl font-medium text-center py-3 block hover:text-primary transition-colors"
+          >Sobre</a
+        >
+        <a
+          href="#casting"
+          class="mobile-nav-link text-xl font-medium text-center py-3 block hover:text-primary transition-colors"
+          >Casting</a
+        >
+        <a
+          href="#marcas"
+          class="mobile-nav-link text-xl font-medium text-center py-3 block hover:text-primary transition-colors"
+          >Marcas</a
+        >
+        <a
+          href="#equipe"
+          class="mobile-nav-link text-xl font-medium text-center py-3 block hover:text-primary transition-colors"
+          >Equipe</a
+        >
+        <a
+          href="#contato"
+          class="mobile-nav-link text-xl font-medium text-center py-3 block hover:text-primary transition-colors"
+          >Contato</a
+        >
+      </nav>
+    </div>
+
+    <!-- Hero Section -->
+    <section
+      class="relative min-h-screen flex items-center justify-center pt-20 px-4"
+    >
+      <div class="absolute inset-0 z-0">
+        <div class="absolute inset-0 bg-black/10 z-10"></div>
+        <div
+          class="w-full h-full bg-cover bg-center"
+          data-alt="High-end studio marketing agency workspace"
+          style="background-image: url(&quot;./assets/Fundo---Cria.png&quot;)"
+        ></div>
+      </div>
+      <div class="relative z-20 text-center max-w-4xl mx-auto">
+        <h2
+          class="text-4xl md:text-7xl font-black mb-6 leading-[1.1] tracking-tight"
+        >
+          Criações <span class="gold-gradient-text">genuínas</span>.<br />
+          Conexões <span class="gold-gradient-text">reais</span>.<br />
+          Resultados <span class="gold-gradient-text">concretos</span>!<br />
+        </h2>
+        <p class="text-lg md:text-xl text-white/80 mb-10 max-w-2xl mx-auto">
+          Elevando sua marca através de estratégias sofisticadas e o marketing
+          de influência mais moderno do mercado.
+        </p>
+      </div>
+    </section>
+    <!-- About Section -->
+    <section class="py-24 bg-surface-dark px-6 lg:px-40" id="sobre">
+      <div
+        class="max-w-[1200px] mx-auto grid md:grid-cols-2 gap-16 items-center"
+      >
+        <div class="relative">
+          <div
+            class="aspect-[4/5] rounded-xl overflow-hidden border border-white/10"
+          >
+            <div
+              class="w-full h-full bg-cover bg-center"
+              data-alt="Modern creative team collaborating in office"
+              style="
+                background-image: url(&quot;./assets/cria-story-2.png&quot;);
+              "
+            ></div>
+          </div>
+          <div
+            class="absolute -bottom-6 -right-6 bg-primary p-8 rounded-xl hidden lg:block"
+          >
+            <p class="text-black font-black text-4xl leading-none">+50</p>
+            <p class="text-black/80 font-bold text-sm">Marcas Atendidas</p>
+          </div>
+        </div>
+        <div class="flex flex-col gap-6">
+          <span class="text-primary font-bold tracking-widest uppercase text-sm"
+            >Quem Somos</span
+          >
+          <h3 class="text-4xl font-black">
+            A Cria é uma agência de influência que transforma criatividade em
+            conexão.
+          </h3>
+          <p class="text-white/60 text-lg leading-relaxed">
+            Desde 2025 aproximamos marcas de pessoas através de criadores que
+            vivem e respiram o digital de forma genuína. <br />
+          </p>
+
+          <p class="text-white/60 text-lg leading-relaxed">
+            Acreditamos na força da influência como ferramenta de transformação.
+            Nosso propósito é gerar conexões reais entre marcas e pessoas,
+            criando histórias que inspiram, performam e geram impacto.
+          </p>
+          <p class="text-white/60 text-lg leading-relaxed">
+            Atuamos lado a lado com nossos influenciadores, cuidando da
+            estratégia, da produção e da performance, para que cada entrega seja
+            memorável.
+          </p>
+          <div class="pt-4">
+            <a
+              class="text-primary font-bold flex items-center gap-2 hover:translate-x-2 transition-transform"
+              href="./casting.html"
+            >
+              Conheça nossos CRIAS
+              <span class="material-symbols-outlined">arrow_forward</span>
+            </a>
+          </div>
+        </div>
+      </div>
+    </section>
+    <!-- Casting Section -->
+    <section class="py-24 px-6 lg:px-40" id="casting">
+      <div class="max-w-[1200px] mx-auto">
+        <div class="flex justify-between items-end mb-16">
+          <div>
+            <span
+              class="text-primary font-bold tracking-widest uppercase text-sm"
+              >Talentos</span
+            >
+            <h3 class="text-4xl font-black mt-2">Casting Exclusivo</h3>
+          </div>
+          <a
+            href="casting.html"
+            class="block md:flex items-center gap-2 text-primary font-bold text-sm group hover:translate-x-2 transition-all p-4 -m-4 rounded-lg hover:bg-border-gold/50"
+          >
+            Ver todos
+            <span
+              class="material-symbols-outlined text-xs group-hover:translate-x-1 transition-transform"
+            >
+              arrow_forward
+            </span>
+          </a>
+        </div>
+        <div class="grid grid-cols-2 md:grid-cols-4 gap-8 md:gap-12">
+          <!-- Profile Items -->
+          <a href="../users/adonias.html">
+            <div class="flex flex-col items-center gap-4 group cursor-pointer">
+              <div
+                class="w-full aspect-square rounded-full border-2 border-transparent group-hover:border-primary p-1 transition-all duration-300"
+              >
+                <div
+                  class="w-full h-full rounded-full bg-cover bg-top overflow-hidden"
+                  data-alt="Portrait of a female fashion influencer"
+                  style="
+                    background-image: url(./assets/casting/ADONIAS.png);
+                  "
+                ></div>
+              </div>
+              <p class="text-primary font-medium tracking-wide">@adonias</p>
+            </div>
+          </a>
+
+          <a href="../users/adroaldo.html">
+            <div class="flex flex-col items-center gap-4 group cursor-pointer">
+              <div
+                class="w-full aspect-square rounded-full border-2 border-transparent group-hover:border-primary p-1 transition-all duration-300"
+              >
+                <div
+                  class="w-full h-full rounded-full bg-cover bg-bottom overflow-hidden"
+                  data-alt="Portrait of a female fashion influencer"
+                  style="
+                    background-image: url(./assets/casting/ADROALDO.png);
+                  "
+                ></div>
+              </div>
+              <p class="text-primary font-medium tracking-wide">@adroaldo</p>
+            </div>
+          </a>
+          
+          <a href="../users/arthur.html">
+            <div class="flex flex-col items-center gap-4 group cursor-pointer">
+              <div
+                class="w-full aspect-square rounded-full border-2 border-transparent group-hover:border-primary p-1 transition-all duration-300"
+              >
+                <div
+                  class="w-full h-full rounded-full bg-cover bg-top-hidden"
+                  data-alt="Portrait of a female fashion influencer"
+                  style="
+                    background-image: url(./assets/casting/ARTHUR.png);
+                  "
+                ></div>
+              </div>
+              <p class="text-primary font-medium tracking-wide">@arthurlucass_10
+            </div>
+          </a>
+
+          <a href="../users/atleticomemeiro.html">
+            <div class="flex flex-col items-center gap-4 group cursor-pointer">
+              <div
+                class="w-full aspect-square rounded-full border-2 border-transparent group-hover:border-primary p-1 transition-all duration-300"
+              >
+                <div
+                  class="w-full h-full rounded-full bg-cover bg-top overflow-hidden"
+                  data-alt="Portrait of a female fashion influencer"
+                  style="
+                    background-image: url(./assets/casting/LUCAS\ -ATLETICO\ MEMEIRO.png);
+                  "
+                ></div>
+              </div>
+              <p class="text-primary font-medium tracking-wide">@atleticomemeiro</p>
+            </div>
+          </a>
+
+          <a href="../users/camila.html">
+            <div class="flex flex-col items-center gap-4 group cursor-pointer">
+              <div
+                class="w-full aspect-square rounded-full border-2 border-transparent group-hover:border-primary p-1 transition-all duration-300"
+              >
+                <div
+                  class="w-full h-full rounded-full bg-cover bg-top overflow-hidden"
+                  data-alt="Portrait of a female fashion influencer"
+                  style="
+                    background-image: url(./assets/casting/CAMILA.png);
+                  "
+                ></div>
+              </div>
+              <p class="text-primary font-medium tracking-wide">@camillaminussi</p>
+            </div>
+          </a>
+
+            <a href="../users/canalcontraovento.html">
+            <div class="flex flex-col items-center gap-4 group cursor-pointer">
+              <div
+                class="w-full aspect-square rounded-full border-2 border-transparent group-hover:border-primary p-1 transition-all duration-300"
+              >
+                <div
+                  class="w-full h-full rounded-full bg-cover bg-top"
+                  data-alt="Portrait of a influencer"
+                  style="
+                    background-image: url(./assets/casting/LUCAS\ GUSMAO\ CONTRA\ O\ VENTO.png);
+                  "
+                ></div>
+              </div>
+              <p class="text-primary font-medium tracking-wide">@canalcontraovento</p>
+            </div>
+          </a>
+
+           <a href="../users/carla.html">
+            <div class="flex flex-col items-center gap-4 group cursor-pointer">
+              <div
+                class="w-full aspect-square rounded-full border-2 border-transparent group-hover:border-primary p-1 transition-all duration-300"
+              >
+                <div
+                  class="w-full h-full rounded-full bg-cover bg-top overflow-hidden"
+                  data-alt="Portrait of a female fashion influencer"
+                  style="
+                    background-image: url(./assets/casting/CARLA.png);
+                  "
+                ></div>
+              </div>
+              <p class="text-primary font-medium tracking-wide">@carla.mpessoa
+            </div>
+          </a>
+
+          <a href="../users/catherine.html">
+            <div class="flex flex-col items-center gap-4 group cursor-pointer">
+              <div
+                class="w-full aspect-square rounded-full border-2 border-transparent group-hover:border-primary p-1 transition-all duration-300"
+              >
+                <div
+                  class="w-full h-full rounded-full bg-cover bg-top overflow-hidden"
+                  data-alt="Portrait of a female fashion influencer"
+                  style="
+                    background-image: url(./assets/casting/CATHERINE.png);
+                  "
+                ></div>
+              </div>
+              <p class="text-primary font-medium tracking-wide">@catherinerabelo
+            </div>
+          </a>
+        </div>
+      </div>
+    </section>
+    <!-- Brands Section -->
+    <section
+      class="py-24 bg-background-light dark:bg-background-dark"
+      id="marcas"
+    >
+      <div class="max-w-[1200px] mx-auto px-6 lg:px-40 text-center mb-12">
+        <h1 class="text-4xl font-black text-white">
+          Marcas que já criaram com a gente
+        </h1>
+      </div>
+
+      <!-- Carrossel Infinito 3 fileiras, alternando direção -->
+      <div class="overflow-hidden relative">
+        <div class="flex flex-col gap-6 md:gap-10">
+          <!-- ROW 1 (direita -> esquerda) -->
+          <div class="flex gap-6 md:gap-10 whitespace-nowrap animate-scroll">
+            <img
+              src="./assets/marcas/1.png"
+              alt="Marca 1"
+              class="h-16 md:h-20 object-contain"
+            />
+            <img
+              src="./assets/marcas/2.png"
+              alt="Marca 2"
+              class="h-16 md:h-20 object-contain"
+            />
+            <img
+              src="./assets/marcas/3.png"
+              alt="Marca 3"
+              class="h-16 md:h-20 object-contain"
+            />
+            <img
+              src="./assets/marcas/4.png"
+              alt="Marca 4"
+              class="h-16 md:h-20 object-contain"
+            />
+            <img
+              src="./assets/marcas/5.png"
+              alt="Marca 5"
+              class="h-16 md:h-20 object-contain"
+            />
+            <img
+              src="./assets/marcas/6.png"
+              alt="Marca 6"
+              class="h-16 md:h-20 object-contain"
+            />
+            <img
+              src="./assets/marcas/7.png"
+              alt="Marca 7"
+              class="h-16 md:h-20 object-contain"
+            />
+            <img
+              src="./assets/marcas/8.png"
+              alt="Marca 8"
+              class="h-16 md:h-20 object-contain"
+            />
+            <img
+              src="./assets/marcas/9.png"
+              alt="Marca 9"
+              class="h-16 md:h-20 object-contain"
+            />
+            <img
+              src="./assets/marcas/10.png"
+              alt="Marca 10"
+              class="h-16 md:h-20 object-contain"
+            />
+            <img
+              src="./assets/marcas/11.png"
+              alt="Marca 11"
+              class="h-16 md:h-20 object-contain"
+            />
+            <img
+              src="./assets/marcas/12.png"
+              alt="Marca 12"
+              class="h-16 md:h-20 object-contain"
+            />
+            <img
+              src="./assets/marcas/13.png"
+              alt="Marca 13"
+              class="h-16 md:h-20 object-contain"
+            />
+            <img
+              src="./assets/marcas/14.png"
+              alt="Marca 14"
+              class="h-16 md:h-20 object-contain"
+            />
+            <img
+              src="./assets/marcas/15.png"
+              alt="Marca 15"
+              class="h-16 md:h-20 object-contain"
+            />
+            <!-- duplicados para loop -->
+            <img
+              src="./assets/marcas/1.png"
+              alt="Marca 1"
+              class="h-16 md:h-20 object-contain"
+            />
+            <img
+              src="./assets/marcas/2.png"
+              alt="Marca 2"
+              class="h-16 md:h-20 object-contain"
+            />
+            <img
+              src="./assets/marcas/3.png"
+              alt="Marca 3"
+              class="h-16 md:h-20 object-contain"
+            />
+            <img
+              src="./assets/marcas/4.png"
+              alt="Marca 4"
+              class="h-16 md:h-20 object-contain"
+            />
+            <img
+              src="./assets/marcas/5.png"
+              alt="Marca 5"
+              class="h-16 md:h-20 object-contain"
+            />
+            <img
+              src="./assets/marcas/6.png"
+              alt="Marca 6"
+              class="h-16 md:h-20 object-contain"
+            />
+            <img
+              src="./assets/marcas/7.png"
+              alt="Marca 7"
+              class="h-16 md:h-20 object-contain"
+            />
+            <img
+              src="./assets/marcas/8.png"
+              alt="Marca 8"
+              class="h-16 md:h-20 object-contain"
+            />
+            <img
+              src="./assets/marcas/9.png"
+              alt="Marca 9"
+              class="h-16 md:h-20 object-contain"
+            />
+            <img
+              src="./assets/marcas/10.png"
+              alt="Marca 10"
+              class="h-16 md:h-20 object-contain"
+            />
+            <img
+              src="./assets/marcas/11.png"
+              alt="Marca 11"
+              class="h-16 md:h-20 object-contain"
+            />
+            <img
+              src="./assets/marcas/12.png"
+              alt="Marca 12"
+              class="h-16 md:h-20 object-contain"
+            />
+            <img
+              src="./assets/marcas/13.png"
+              alt="Marca 13"
+              class="h-16 md:h-20 object-contain"
+            />
+            <img
+              src="./assets/marcas/14.png"
+              alt="Marca 14"
+              class="h-16 md:h-20 object-contain"
+            />
+            <img
+              src="./assets/marcas/15.png"
+              alt="Marca 15"
+              class="h-16 md:h-20 object-contain"
+            />
+          </div>
+
+          <!-- ROW 2 (esquerda -> direita) -->
+          <div
+            class="flex gap-6 md:gap-10 whitespace-nowrap animate-scroll-reverse"
+          >
+            <img
+              src="./assets/marcas/16.png"
+              alt="Marca 16"
+              class="h-16 md:h-20 object-contain"
+            />
+            <img
+              src="./assets/marcas/17.png"
+              alt="Marca 17"
+              class="h-16 md:h-20 object-contain"
+            />
+            <img
+              src="./assets/marcas/18.png"
+              alt="Marca 18"
+              class="h-16 md:h-20 object-contain"
+            />
+            <img
+              src="./assets/marcas/19.png"
+              alt="Marca 19"
+              class="h-16 md:h-20 object-contain"
+            />
+            <img
+              src="./assets/marcas/20.png"
+              alt="Marca 20"
+              class="h-16 md:h-20 object-contain"
+            />
+            <img
+              src="./assets/marcas/21.png"
+              alt="Marca 21"
+              class="h-16 md:h-20 object-contain"
+            />
+            <img
+              src="./assets/marcas/22.png"
+              alt="Marca 22"
+              class="h-16 md:h-20 object-contain"
+            />
+            <img
+              src="./assets/marcas/23.png"
+              alt="Marca 23"
+              class="h-16 md:h-20 object-contain"
+            />
+            <img
+              src="./assets/marcas/24.png"
+              alt="Marca 24"
+              class="h-16 md:h-20 object-contain"
+            />
+            <img
+              src="./assets/marcas/25.png"
+              alt="Marca 25"
+              class="h-16 md:h-20 object-contain"
+            />
+            <img
+              src="./assets/marcas/26.png"
+              alt="Marca 26"
+              class="h-16 md:h-20 object-contain"
+            />
+            <img
+              src="./assets/marcas/27.png"
+              alt="Marca 27"
+              class="h-16 md:h-20 object-contain"
+            />
+            <img
+              src="./assets/marcas/28.png"
+              alt="Marca 28"
+              class="h-16 md:h-20 object-contain"
+            />
+            <img
+              src="./assets/marcas/29.png"
+              alt="Marca 29"
+              class="h-16 md:h-20 object-contain"
+            />
+            <img
+              src="./assets/marcas/30.png"
+              alt="Marca 30"
+              class="h-16 md:h-20 object-contain"
+            />
+            <!-- duplicados para loop -->
+            <img
+              src="./assets/marcas/16.png"
+              alt="Marca 16"
+              class="h-16 md:h-20 object-contain"
+            />
+            <img
+              src="./assets/marcas/17.png"
+              alt="Marca 17"
+              class="h-16 md:h-20 object-contain"
+            />
+            <img
+              src="./assets/marcas/18.png"
+              alt="Marca 18"
+              class="h-16 md:h-20 object-contain"
+            />
+            <img
+              src="./assets/marcas/19.png"
+              alt="Marca 19"
+              class="h-16 md:h-20 object-contain"
+            />
+            <img
+              src="./assets/marcas/20.png"
+              alt="Marca 20"
+              class="h-16 md:h-20 object-contain"
+            />
+            <img
+              src="./assets/marcas/21.png"
+              alt="Marca 21"
+              class="h-16 md:h-20 object-contain"
+            />
+            <img
+              src="./assets/marcas/22.png"
+              alt="Marca 22"
+              class="h-16 md:h-20 object-contain"
+            />
+            <img
+              src="./assets/marcas/23.png"
+              alt="Marca 23"
+              class="h-16 md:h-20 object-contain"
+            />
+            <img
+              src="./assets/marcas/24.png"
+              alt="Marca 24"
+              class="h-16 md:h-20 object-contain"
+            />
+            <img
+              src="./assets/marcas/25.png"
+              alt="Marca 25"
+              class="h-16 md:h-20 object-contain"
+            />
+            <img
+              src="./assets/marcas/26.png"
+              alt="Marca 26"
+              class="h-16 md:h-20 object-contain"
+            />
+            <img
+              src="./assets/marcas/27.png"
+              alt="Marca 27"
+              class="h-16 md:h-20 object-contain"
+            />
+            <img
+              src="./assets/marcas/28.png"
+              alt="Marca 28"
+              class="h-16 md:h-20 object-contain"
+            />
+            <img
+              src="./assets/marcas/29.png"
+              alt="Marca 29"
+              class="h-16 md:h-20 object-contain"
+            />
+            <img
+              src="./assets/marcas/30.png"
+              alt="Marca 30"
+              class="h-16 md:h-20 object-contain"
+            />
+          </div>
+
+          <!-- ROW 3 (direita -> esquerda) -->
+          <div class="flex gap-6 md:gap-10 whitespace-nowrap animate-scroll">
+            <img
+              src="./assets/marcas/35.png"
+              alt="Marca 35"
+              class="h-16 md:h-20 object-contain"
+            />
+            <img
+              src="./assets/marcas/36.png"
+              alt="Marca 36"
+              class="h-16 md:h-20 object-contain"
+            />
+            <img
+              src="./assets/marcas/37.png"
+              alt="Marca 37"
+              class="h-16 md:h-20 object-contain"
+            />
+            <img
+              src="./assets/marcas/38.png"
+              alt="Marca 38"
+              class="h-16 md:h-20 object-contain"
+            />
+            <img
+              src="./assets/marcas/39.png"
+              alt="Marca 39"
+              class="h-16 md:h-20 object-contain"
+            />
+            <img
+              src="./assets/marcas/40.png"
+              alt="Marca 40"
+              class="h-16 md:h-20 object-contain"
+            />
+            <img
+              src="./assets/marcas/41.png"
+              alt="Marca 41"
+              class="h-16 md:h-20 object-contain"
+            />
+            <img
+              src="./assets/marcas/42.png"
+              alt="Marca 42"
+              class="h-16 md:h-20 object-contain"
+            />
+            <img
+              src="./assets/marcas/43.png"
+              alt="Marca 43"
+              class="h-16 md:h-20 object-contain"
+            />
+            <img
+              src="./assets/marcas/44.png"
+              alt="Marca 44"
+              class="h-16 md:h-20 object-contain"
+            />
+            <img
+              src="./assets/marcas/45.png"
+              alt="Marca 45"
+              class="h-16 md:h-20 object-contain"
+            />
+            <!-- duplicados para loop -->
+            <img
+              src="./assets/marcas/35.png"
+              alt="Marca 35"
+              class="h-16 md:h-20 object-contain"
+            />
+            <img
+              src="./assets/marcas/36.png"
+              alt="Marca 36"
+              class="h-16 md:h-20 object-contain"
+            />
+            <img
+              src="./assets/marcas/37.png"
+              alt="Marca 37"
+              class="h-16 md:h-20 object-contain"
+            />
+            <img
+              src="./assets/marcas/38.png"
+              alt="Marca 38"
+              class="h-16 md:h-20 object-contain"
+            />
+            <img
+              src="./assets/marcas/39.png"
+              alt="Marca 39"
+              class="h-16 md:h-20 object-contain"
+            />
+            <img
+              src="./assets/marcas/40.png"
+              alt="Marca 40"
+              class="h-16 md:h-20 object-contain"
+            />
+            <img
+              src="./assets/marcas/41.png"
+              alt="Marca 41"
+              class="h-16 md:h-20 object-contain"
+            />
+            <img
+              src="./assets/marcas/42.png"
+              alt="Marca 42"
+              class="h-16 md:h-20 object-contain"
+            />
+            <img
+              src="./assets/marcas/43.png"
+              alt="Marca 43"
+              class="h-16 md:h-20 object-contain"
+            />
+            <img
+              src="./assets/marcas/44.png"
+              alt="Marca 44"
+              class="h-16 md:h-20 object-contain"
+            />
+            <img
+              src="./assets/marcas/45.png"
+              alt="Marca 45"
+              class="h-16 md:h-20 object-contain"
+            />
+          </div>
+        </div>
+      </div>
+
+      <!-- Style integrado -->
+      <style>
+        @keyframes scroll {
+          0% {
+            transform: translateX(0);
+          }
+          100% {
+            transform: translateX(-50%);
+          }
+        }
+        @keyframes scroll-reverse {
+          0% {
+            transform: translateX(-50%);
+          }
+          100% {
+            transform: translateX(0);
+          }
+        }
+        .animate-scroll {
+          animation: scroll 30s linear infinite;
+        }
+        .animate-scroll-reverse {
+          animation: scroll-reverse 30s linear infinite;
+        }
+      </style>
+    </section>
+    <!-- Team Section -->
+    <section class="py-24 bg-background-dark" id="equipe">
+      <div class="max-w-[1200px] mx-auto px-3 lg:px-40">
+        <div class="text-center mb-16">
+          <span
+            class="text-primary font-bold tracking-widest uppercase text-sm"
+          >
+            Nossa Equipe
+          </span>
+          <h3 class="text-4xl font-black mt-2">Mentes Criativas</h3>
+        </div>
+      </div>
+
+      <!-- MOBILE SCROLL -->
+      <div class="md:hidden relative">
+        <div
+          class="flex gap-6 overflow-x-auto px-6 pb-4 snap-x snap-mandatory scroll-smooth no-scrollbar"
+        >
+          <!-- CARD -->
+          <div
+            class="min-w-[75%] snap-center flex-shrink-0 flex flex-col items-center text-center p-6 rounded-xl bg-surface-dark border border-white/5"
+          >
+            <div
+              class="size-32 rounded-full overflow-hidden mb-6 border-4 border-white/10"
+            >
+              <div
+                class="w-full h-full bg-cover bg-center"
+                style="
+                  background-image: url(&quot;./assets/equipe/Tatiany Sousa_ CEO & Head de negócios.jpeg&quot;);
+                "
+              ></div>
+            </div>
+            <h4 class="text-xl font-bold">Tatiany Sousa</h4>
+            <p class="text-white/40 text-sm">CEO & Head de negócios</p>
+          </div>
+
+          <div
+            class="min-w-[75%] snap-center flex-shrink-0 flex flex-col items-center text-center p-6 rounded-xl bg-surface-dark border border-white/5"
+          >
+            <div
+              class="size-32 rounded-full overflow-hidden mb-6 border-4 border-white/10"
+            >
+              <div
+                class="w-full h-full bg-cover bg-center"
+                style="
+                  background-image: url(&quot;./assets/equipe/Laura Ferrer_ Diretora Criativa.jpg&quot;);
+                "
+              ></div>
+            </div>
+            <h4 class="text-xl font-bold">Laura Ferrer</h4>
+            <p class="text-white/40 text-sm">Diretora Criativa</p>
+          </div>
+
+          <div
+            class="min-w-[75%] snap-center flex-shrink-0 flex flex-col items-center text-center p-6 rounded-xl bg-surface-dark border border-white/5"
+          >
+            <div
+              class="size-32 rounded-full overflow-hidden mb-6 border-4 border-white/10"
+            >
+              <div
+                class="w-full h-full bg-cover bg-center"
+                style="
+                  background-image: url(&quot;./assets/equipe/ISADORA AMORIM_ Comercial.jpeg&quot;);
+                "
+              ></div>
+            </div>
+            <h4 class="text-xl font-bold">Isadora Amorim</h4>
+            <p class="text-white/40 text-sm">Comercial</p>
+          </div>
+
+          <div
+            class="min-w-[75%] snap-center flex-shrink-0 flex flex-col items-center text-center p-6 rounded-xl bg-surface-dark border border-white/5"
+          >
+            <div
+              class="size-32 rounded-full overflow-hidden mb-6 border-4 border-white/10"
+            >
+              <div
+                class="w-full h-full bg-cover bg-center"
+                style="
+                  background-image: url(&quot;./assets/equipe/LEONARDO RODRIGUES_ Comunicação e Marketing.jpeg&quot;);
+                "
+              ></div>
+            </div>
+            <h4 class="text-xl font-bold">Leonardo Rodrigues</h4>
+            <p class="text-white/40 text-sm">Comunicação e Marketing</p>
+          </div>
+
+          <div
+            class="min-w-[75%] snap-center flex-shrink-0 flex flex-col items-center text-center p-6 rounded-xl bg-surface-dark border border-white/5"
+          >
+            <div
+              class="size-32 rounded-full overflow-hidden mb-6 border-4 border-white/10"
+            >
+              <div
+                class="w-full h-full bg-cover bg-center"
+                style="
+                  background-image: url(&quot;./assets/equipe/Samuel Lima_ Videomaker.jpeg&quot;);
+                "
+              ></div>
+            </div>
+            <h4 class="text-xl font-bold">Samuel Lima</h4>
+            <p class="text-white/40 text-sm">Videomaker</p>
+          </div>
+        </div>
+      </div>
+
+      <!-- DESKTOP GRID -->
+      <div class="hidden md:block px-3 lg:px-40">
+        <div
+          class="max-w-[1200px] mx-auto grid grid-cols-2 lg:grid-cols-5 gap-6 sm:gap-8 lg:gap-4"
+        >
+          <div
+            class="min-w-[75%] snap-center flex-shrink-0 flex flex-col items-center text-center p-6 rounded-xl bg-surface-dark border border-white/5"
+          >
+            <div
+              class="size-32 rounded-full overflow-hidden mb-6 border-4 border-white/10"
+            >
+              <div
+                class="w-full h-full bg-cover bg-center"
+                style="
+                  background-image: url(&quot;./assets/equipe/Tatiany Sousa_ CEO & Head de negócios.jpeg&quot;);
+                "
+              ></div>
+            </div>
+            <h4 class="text-xl font-bold">Tatiany Sousa</h4>
+            <p class="text-white/40 text-sm">CEO & Head de negócios</p>
+          </div>
+
+          <div
+            class="min-w-[75%] snap-center flex-shrink-0 flex flex-col items-center text-center p-6 rounded-xl bg-surface-dark border border-white/5"
+          >
+            <div
+              class="size-32 rounded-full overflow-hidden mb-6 border-4 border-white/10"
+            >
+              <div
+                class="w-full h-full bg-cover bg-center"
+                style="
+                  background-image: url(&quot;./assets/equipe/Laura Ferrer_ Diretora Criativa.jpg&quot;);
+                "
+              ></div>
+            </div>
+            <h4 class="text-xl font-bold">Laura Ferrer</h4>
+            <p class="text-white/40 text-sm">Diretora Criativa</p>
+          </div>
+
+          <div
+            class="min-w-[75%] snap-center flex-shrink-0 flex flex-col items-center text-center p-6 rounded-xl bg-surface-dark border border-white/5"
+          >
+            <div
+              class="size-32 rounded-full overflow-hidden mb-6 border-4 border-white/10"
+            >
+              <div
+                class="w-full h-full bg-cover bg-center"
+                style="
+                  background-image: url(&quot;./assets/equipe/ISADORA AMORIM_ Comercial.jpeg&quot;);
+                "
+              ></div>
+            </div>
+            <h4 class="text-xl font-bold">Isadora Amorim</h4>
+            <p class="text-white/40 text-sm">Comercial</p>
+          </div>
+
+          <div
+            class="min-w-[75%] snap-center flex-shrink-0 flex flex-col items-center text-center p-6 rounded-xl bg-surface-dark border border-white/5"
+          >
+            <div
+              class="size-32 rounded-full overflow-hidden mb-6 border-4 border-white/10"
+            >
+              <div
+                class="w-full h-full bg-cover bg-center"
+                style="
+                  background-image: url(&quot;./assets/equipe/LEONARDO RODRIGUES_ Comunicação e Marketing.jpeg&quot;);
+                "
+              ></div>
+            </div>
+            <h4 class="text-xl font-bold">Leonardo Rodrigues</h4>
+            <p class="text-white/40 text-sm">Comunicação e Marketing</p>
+          </div>
+
+          <div
+            class="min-w-[75%] snap-center flex-shrink-0 flex flex-col items-center text-center p-6 rounded-xl bg-surface-dark border border-white/5"
+          >
+            <div
+              class="size-32 rounded-full overflow-hidden mb-6 border-4 border-white/10"
+            >
+              <div
+                class="w-full h-full bg-cover bg-center"
+                style="
+                  background-image: url(&quot;./assets/equipe/Samuel Lima_ Videomaker.jpeg&quot;);
+                "
+              ></div>
+            </div>
+            <h4 class="text-xl font-bold">Samuel Lima</h4>
+            <p class="text-white/40 text-sm">Videomaker</p>
+          </div>
+        </div>
+      </div>
+    </section>
+    <!-- Contact Section -->
+    <section class="py-24 px-6 lg:px-40 bg-surface-dark" id="contato">
+      <div class="max-w-[1200px] mx-auto text-center">
+        <h3 class="text-5xl md:text-6xl font-black mb-8">Vamos conversar?</h3>
+        <p class="text-white/60 text-lg mb-16 max-w-2xl mx-auto">
+          Estamos prontos para criar a próxima grande conexão para sua marca.
+          Entre em contato por qualquer um de nossos canais oficiais.
+        </p>
+        <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
+          <a
+            class="flex flex-col items-center gap-4 p-10 rounded-xl bg-background-dark border border-white/10 hover:border-primary transition-all group"
+            href="mailto:contato@criainflu.com"
+          >
+            <span
+              class="material-symbols-outlined text-4xl text-primary group-hover:scale-110 transition-transform"
+              >mail</span
+            >
+            <span class="font-bold text-xl">Email</span>
+            <span class="text-white/40">contato@criainflu.com</span>
+          </a>
+          <a
+            class="flex flex-col items-center gap-4 p-10 rounded-xl bg-background-dark border border-white/10 hover:border-primary transition-all group"
+            href="https://www.instagram.com/criainflu/"
+          >
+            <span
+              class="material-symbols-outlined text-4xl text-primary group-hover:scale-110 transition-transform"
+              >camera_alt</span
+            >
+            <span class="font-bold text-xl">Instagram</span>
+            <span class="text-white/40">@criainflu</span>
+          </a>
+          <a
+            class="flex flex-col items-center gap-4 p-10 rounded-xl bg-background-dark border border-white/10 hover:border-primary transition-all group"
+            href="https://www.linkedin.com/company/criainflu/"
+          >
+            <span
+              class="material-symbols-outlined text-4xl text-primary group-hover:scale-110 transition-transform"
+              >work</span
+            >
+            <span class="font-bold text-xl">LinkedIn</span>
+            <span class="text-white/40">CRIA Marketing de Influência</span>
+          </a>
+        </div>
+      </div>
+    </section>
+    <!-- Footer -->
+    <footer class="bg-black/50 border-t border-white/10 py-12 px-4 md:px-20">
+      <div
+        class="max-w-[1200px] mx-auto flex flex-col md:flex-row justify-between items-center gap-8"
+      >
+        <div class="flex items-center gap-3">
+          <img
+            src="../assets/logo.png"
+            alt="CRIA Logo"
+            class="w-auto h-12"
+            loading="lazy"
+          />
+        </div>
+        <p class="text-white/40 text-sm">
+          © 2025 CRIA Marketing de Influência. Todos os direitos reservados.
+        </p>
+        <div class="flex gap-6">
+          <a
+            class="text-white/40 hover:text-primary transition-colors text-sm"
+            href="https://www.instagram.com/criainflu/"
+            >Instagram</a
+          >
+          <a
+            class="text-white/40 hover:text-primary transition-colors text-sm"
+            href="https://www.linkedin.com/company/criainflu/"
+            >LinkedIn</a
+          >
+          <a
+            class="text-white/40 hover:text-primary transition-colors text-sm"
+            href="https://www.tiktok.com/@criainflu"
+            >TikTok</a
+          >
+        </div>
+      </div>
+    </footer>
+    <script>
+      // MENU MOBILE FUNCIONAL
+      const menuBtn = document.getElementById("mobile-menu-btn");
+      const closeBtn = document.getElementById("close-menu-btn");
+      const mobileMenu = document.getElementById("mobile-menu");
+      const mobileLinks = document.querySelectorAll(".mobile-nav-link");
+      const body = document.body;
+
+      function openMenu() {
+        mobileMenu.classList.remove("-translate-x-full");
+        body.style.overflow = "hidden";
+      }
+
+      function closeMenu() {
+        mobileMenu.classList.add("-translate-x-full");
+        body.style.overflow = "";
+      }
+
+      menuBtn.addEventListener("click", openMenu);
+      closeBtn.addEventListener("click", closeMenu);
+
+      // FECHAR AO CLICAR EM LINK
+      mobileLinks.forEach((link) => {
+        link.addEventListener("click", closeMenu);
+      });
+
+      // FECHAR AO CLICAR FORA
+      mobileMenu.addEventListener("click", (e) => {
+        if (e.target === mobileMenu) closeMenu();
+      });
+    </script>
+  </body>
+</html>

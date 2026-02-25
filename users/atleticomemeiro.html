@@ -1,0 +1,224 @@
+<!doctype html>
+<html class="dark" lang="pt-br">
+  <head>
+    <meta charset="utf-8" />
+    <meta content="width=device-width, initial-scale=1.0" name="viewport" />
+    <title>Influencer Profile | CRIA</title>
+    <link
+      rel="shortcut icon"
+      href="../assets/avatar-cria.png"
+      type="image/x-icon"
+    />
+    <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+    <link
+      href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap"
+      rel="stylesheet"
+    />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&amp;display=swap"
+      rel="stylesheet"
+    />
+    <script id="tailwind-config">
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            colors: {
+              primary: "#DEB533",
+              "background-light": "#f8f7f6",
+              "background-dark": "#000000",
+            },
+            fontFamily: {
+              display: ["Inter", "sans-serif"],
+            },
+            borderRadius: {
+              DEFAULT: "0.25rem",
+              lg: "0.5rem",
+              xl: "0.75rem",
+              full: "9999px",
+            },
+          },
+        },
+      };
+    </script>
+    <style>
+      .material-symbols-outlined {
+        font-variation-settings:
+          "FILL" 0,
+          "wght" 400,
+          "GRAD" 0,
+          "opsz" 24;
+      }
+      body {
+        font-family: "Inter", sans-serif;
+      }
+      .glass-nav {
+        background: rgba(0, 0, 0, 0.8);
+        backdrop-filter: blur(10px);
+      }
+    </style>
+  </head>
+  <body
+    class="bg-background-light dark:bg-background-dark text-white font-display"
+  >
+    <header
+      class="sticky top-0 z-50 glass-nav border-b border-white/10 px-4 md:px-20 lg:px-40 py-4"
+    >
+      <div class="max-w-[1200px] mx-auto flex items-center justify-between">
+        <div class="flex items-center gap-3">
+          <a href="../index.html" class="cursor-pointer">
+            <img
+              src="../assets/logo.png"
+              alt="CRIA Logo"
+              class="w-auto h-12"
+              loading="lazy"
+            />
+          </a>
+        </div>
+        <div class="hidden md:flex items-center gap-10">
+          <a
+            class="text-white/80 hover:text-primary text-sm font-medium transition-colors"
+            href="../casting.html"
+            >Talentos</a
+          >
+          <a
+            class="text-white/80 hover:text-primary text-sm font-medium transition-colors"
+            href="../index.html#sobre"
+            >Sobre</a
+          >
+          <a
+            class="text-white/80 hover:text-primary text-sm font-medium transition-colors"
+            href="../index.html#contato"
+            >Contato</a
+          >
+        </div>
+        <div class="flex gap-3">
+          <a href="https://wa.me/+5531998579586" target="_blank">
+            <button
+              class="flex min-w-[100px] cursor-pointer items-center justify-center rounded-lg h-10 px-5 bg-primary text-black text-sm font-bold transition-transform active:scale-95"
+            >
+              Fale com a CRIA
+            </button>
+          </a>
+        </div>
+      </div>
+    </header>
+
+    <main class="max-w-[1200px] mx-auto px-4 py-10 lg:py-16">
+      <section class="grid grid-cols-1 lg:grid-cols-12 gap-12 items-start mb-4">
+        <div class="lg:col-span-5">
+          <div class="relative">
+            <div
+              class="relative aspect-[3/4] rounded-xl overflow-hidden bg-white/5"
+            >
+              <img
+                alt="Professional portrait of the influencer"
+                class="w-full h-full object-cover"
+                data-alt="Fashion influencer posing in luxury studio setting"
+                src="../assets/casting/LUCAS -ATLETICO MEMEIRO.png"
+              />
+            </div>
+          </div>
+        </div>
+        <div class="lg:col-span-7 flex flex-col justify-center h-full">
+          <div class="mb-3">
+            <span
+              class="inline-block px-3 py-1 bg-white/5 text-primary text-xs font-bold tracking-widest uppercase rounded mb-2"
+              >Top Creator</span
+            >
+            <h1
+              class="text-6xl lg:text-7xl font-extrabold text-white mb-2 leading-tight"
+            >
+              Lucas<span class="text-primary"></span>
+            </h1>
+            <div class="flex items-center gap-3 text-white/60 text-lg">
+              <a href="https://www.instagram.com/atleticomemeiro"><span class="text-primary font-semibold">@atleticomemeiro</span></a>
+              <span class="w-1 h-1 bg-white/20 rounded-full"></span>
+              <span>Futebol | Humor</span>
+            </div>
+          </div>
+
+          <div class="flex items-center gap-3 mt-3">
+            <!-- Instagram -->
+            <a
+              href="https://www.instagram.com/atleticomemeiro"
+              target="_blank"
+              class="inline-flex items-center justify-center w-10 h-10 rounded-full border-2 border-white/80 text-white hover:border-primary hover:text-primary transition-colors"
+              aria-label="Instagram"
+            >
+              <!-- SVG Instagram branco -->
+              <svg
+                xmlns="http://www.w3.org/2000/svg"
+                viewBox="0 0 24 24"
+                class="w-5 h-5"
+                fill="none"
+                stroke="currentColor"
+                stroke-width="2"
+              >
+                <rect x="2" y="2" width="20" height="20" rx="5" ry="5"></rect>
+                <path
+                  d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"
+                ></path>
+                <line x1="17.5" y1="6.5" x2="17.51" y2="6.5"></line>
+              </svg>
+            </a>
+
+            <!-- Email -->
+            <a
+              href="mailto:atleticomemeiro@criainflu.com"
+              class="inline-flex items-center justify-center w-10 h-10 rounded-full border-2 border-white/80 text-white hover:border-primary hover:text-primary transition-colors"
+              aria-label="Email"
+            >
+              <span class="material-symbols-outlined text-lg">mail</span>
+            </a>
+          </div>
+
+          <div class="max-w-[800px] mt-4">
+            <h2 class="text-3xl font-bold text-white mb-6">
+              Bio &amp; Trajetória
+            </h2>
+            <div class="space-y-6 text-lg text-white/70 leading-relaxed">
+              <p>
+                Lucas transformou sua paixão pelo Galo em inspiração e conexão. Depois de enfrentar um momento difícil, encontrou na torcida atleticana força e acolhimento — e dali nasceu o Atlético Memeiro, <strong>hoje uma das vozes mais queridas da Massa. Com humor, emoção e autenticidade</strong>, seus vídeos representam o torcedor comum com leveza e verdade. Mais do que memes, seu conteúdo transmite superação, pertencimento e alegria, consolidando sua presença como referência entre os criadores do Galo.
+              </p>
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+    <footer class="bg-black/50 border-t border-white/10 py-12 px-4 md:px-20">
+      <div
+        class="max-w-[1200px] mx-auto flex flex-col md:flex-row justify-between items-center gap-8"
+      >
+        <div class="flex items-center gap-3">
+          <img
+            src="../assets/logo.png"
+            alt="CRIA Logo"
+            class="w-auto h-12"
+            loading="lazy"
+          />
+        </div>
+        <p class="text-white/40 text-sm">
+          © 2026 CRIA Marketing de Influência. Todos os direitos reservados.
+        </p>
+        <div class="flex gap-6">
+          <a
+            class="text-white/40 hover:text-primary transition-colors text-sm"
+            href="https://www.instagram.com/criainflu/" target="_blank"
+            >Instagram</a
+          >
+          <a
+            class="text-white/40 hover:text-primary transition-colors text-sm"
+            href="https://www.linkedin.com/company/criainflu/" target="_blank"
+            >LinkedIn</a
+          >
+          <a
+            class="text-white/40 hover:text-primary transition-colors text-sm"
+            href="https://www.tiktok.com/@criainflu" target="_blank"
+            >TikTok</a
+          >
+        </div>
+      </div>
+    </footer>
+  </body>
+</html>
